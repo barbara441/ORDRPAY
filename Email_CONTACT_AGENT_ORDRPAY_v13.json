@@ -1,0 +1,1473 @@
+{
+  "name": "Email CONTACT AGENT ORDRPAY v13",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "6e980d2b-3927-4de0-87bb-e241bd5e9ce1",
+      "name": "Start Workflow",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        -2704,
+        3536
+      ]
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "value": "1ngOKcH7exfGsQajYoJfWWSGdW5UMA4kKE-yMTQVdXk4",
+          "mode": "list",
+          "cachedResultName": "OrdrPay LeadGen V3",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ngOKcH7exfGsQajYoJfWWSGdW5UMA4kKE-yMTQVdXk4/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1859134493,
+          "mode": "list",
+          "cachedResultName": "LeadGEN",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ngOKcH7exfGsQajYoJfWWSGdW5UMA4kKE-yMTQVdXk4/edit#gid=1859134493"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "contactUniqueKey": "={{ $json.contactUniqueKey }}",
+            "uniqueKey": "={{ $json.uniqueKey }}",
+            "verificationStatus": "Searching Contact"
+          },
+          "matchingColumns": [
+            "contactUniqueKey"
+          ],
+          "schema": [
+            {
+              "id": "company",
+              "displayName": "company",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "market",
+              "displayName": "market",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "tier",
+              "displayName": "tier",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "industry",
+              "displayName": "industry",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "estimatedRevenue",
+              "displayName": "estimatedRevenue",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "evidenceFound",
+              "displayName": "evidenceFound",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "confidence",
+              "displayName": "confidence",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "confidenceReason",
+              "displayName": "confidenceReason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "website",
+              "displayName": "website",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "painPoint",
+              "displayName": "painPoint",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "whyFit",
+              "displayName": "whyFit",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "uniqueKey",
+              "displayName": "uniqueKey",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "contactUniqueKey",
+              "displayName": "contactUniqueKey",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "contactRank",
+              "displayName": "contactRank",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "firstName",
+              "displayName": "firstName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "lastName",
+              "displayName": "lastName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "title",
+              "displayName": "title",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "email",
+              "displayName": "email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "linkedin",
+              "displayName": "linkedin",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "phone",
+              "displayName": "phone",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "contactReason",
+              "displayName": "contactReason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "notes",
+              "displayName": "notes",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "subject",
+              "displayName": "subject",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "body",
+              "displayName": "body",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "status",
+              "displayName": "status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "verifiedContact",
+              "displayName": "verifiedContact",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "verifiedEmail",
+              "displayName": "verifiedEmail",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "verificationStatus",
+              "displayName": "verificationStatus",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "sendDate",
+              "displayName": "sendDate",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "followUpSent",
+              "displayName": "followUpSent",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "followUpDate",
+              "displayName": "followUpDate",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "confidencereason",
+              "displayName": "confidencereason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "data",
+              "displayName": "data",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -1808,
+        3424
+      ],
+      "id": "7ac835ab-5b26-41c8-8495-2bb50ab2aa1e",
+      "name": "Set Processing Lock",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "M9L8ZIDdoQLUdw2r",
+          "name": "Google Sheets OAuth2 API"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// The Sheets lock node returns the written row, which may drop helper fields.\n// Restore the full lead item (company, contactRank, _mode, etc.) so Tavily/agent work.\n// Match back to the eligible lead by contactUniqueKey.\nconst cuk = ($json.contactUniqueKey || '').toString();\nconst leads = $('Select Eligible Leads').all();\nlet lead = null;\nfor (const it of leads){ if ((it.json.contactUniqueKey||'')===cuk){ lead=it.json; break; } }\nreturn { json: lead || $json };"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1584,
+        3424
+      ],
+      "id": "56474d20-ff78-4c70-a910-3657f6b66a1c",
+      "name": "Restore Lead After Lock"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "c2000000-0000-0000-0000-000000000001",
+              "leftValue": "={{ $json.email }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        112,
+        3344
+      ],
+      "id": "0bcbfee8-ecfc-4438-8515-d4ec28e1e8b9",
+      "name": "Icypeas Found Email?1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.prospeo.io/email-finder",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"first_name\": \"{{ $json.firstName }}\",\n  \"last_name\": \"{{ $json.lastName }}\",\n  \"company\": \"{{ $json.website ? $json.website.replace(/^https?:\\/\\//,'').replace(/^www\\./,'').split('/')[0] : $json.company }}\"\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        336,
+        3280
+      ],
+      "id": "bd94afc9-0047-42ce-82e5-8ec6fb84d70a",
+      "name": "Prospeo Email Finder1",
+      "retryOnFail": true,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "WBkrZjPveyAUl2YI",
+          "name": "Header Auth account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// Reads lead context from the IF node, parses Prospeo response,\n// writes final status by code (consistent with rest of workflow).\nconst lead = $('Icypeas Found Email?1').item.json;\nconst r = $json;\n\n// Prospeo nests the address under response.email; check a few shapes defensively.\nlet email = (\n  (r && r.response && r.response.email) ||\n  (r && r.email) ||\n  (r && r.data && r.data.email) ||\n  ''\n).toString().trim();\n\nreturn { json: {\n  ...lead,\n  email,\n  verifiedEmail: email ? 'YES' : 'NO',\n  verificationStatus: email ? 'Verified Ready for Gmail Draft' : 'Email Not Found'\n}};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        560,
+        3280
+      ],
+      "id": "3fb88e46-2a02-4b02-8c1e-b6ba066810ab",
+      "name": "Merge Fallback Email1"
+    },
+    {
+      "parameters": {
+        "documentId": {
+          "__rl": true,
+          "value": "1ngOKcH7exfGsQajYoJfWWSGdW5UMA4kKE-yMTQVdXk4",
+          "mode": "list",
+          "cachedResultName": "OrdrPay LeadGen V3",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ngOKcH7exfGsQajYoJfWWSGdW5UMA4kKE-yMTQVdXk4/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1859134493,
+          "mode": "list",
+          "cachedResultName": "LeadGEN",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ngOKcH7exfGsQajYoJfWWSGdW5UMA4kKE-yMTQVdXk4/edit#gid=1859134493"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        -2480,
+        3536
+      ],
+      "id": "972d91e9-0087-40b9-8e19-b3a90092d3b7",
+      "name": "Get row(s) in sheet",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "M9L8ZIDdoQLUdw2r",
+          "name": "Google Sheets OAuth2 API"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "jsCode": "// ============================================================\n// SELECT ELIGIBLE LEADS  (v12)\n// - Sheet now uses firstName / lastName columns (no 'name').\n// - Tolerant field reading (header spaces / casing safe).\n// - DEAD set covers all terminal states + the processing lock.\n// - Replacement mode forces contactRank = 2.\n// ============================================================\nconst LIMIT = 15;\n\nfunction get(obj, name){\n  if (obj == null) return '';\n  if (obj[name] != null) return obj[name];\n  const want = name.trim().toLowerCase();\n  for (const k of Object.keys(obj)){\n    if (k.trim().toLowerCase() === want) return obj[k];\n  }\n  return '';\n}\nconst norm = (v) => (v ?? '').toString().trim().toLowerCase();\nconst s    = (v) => (v ?? '').toString().trim();\n\n// Terminal / do-not-touch states. 'searching contact' is the processing lock:\n// it is set right before search and overwritten by the final status at the end,\n// so it only persists if a run dies mid-way (intentional: needs human review).\nconst DEAD = new Set([\n  'not_found',\n  'not found',\n  'do not contact',\n  'verified ready for gmail draft',\n  'draft created',\n  'linkedin only',\n  'searching contact'           // <-- processing lock\n]);\n\nconst seen = new Set();\nconst out = [];\n\nfor (const item of $input.all()){\n  const j = item.json;\n\n  const uKey = s(get(j,'uniqueKey')) || s(get(j,'company'));\n  if (!uKey) continue;\n\n  if (norm(get(j,'sendDate'))) continue;\n  if (norm(get(j,'email'))) continue;\n\n  const status  = norm(get(j,'status'));\n  const vstatus = norm(get(j,'verificationStatus'));\n  if (DEAD.has(status) || DEAD.has(vstatus)) continue;\n\n  // A lead \"has a contact\" if either name part is present.\n  const firstName = s(get(j,'firstName'));\n  const lastName  = s(get(j,'lastName'));\n  const fullName  = [firstName, lastName].filter(Boolean).join(' ');\n\n  let mode = null;\n  if (!fullName){\n    mode = 'new';\n  } else if (vstatus === 'email not found' && status !== 'replacement contact found'){\n    mode = 'replacement';\n  }\n  if (!mode) continue;\n\n  const companyKey = norm(uKey);\n  if (seen.has(companyKey)) continue;\n  seen.add(companyKey);\n\n  // Replacement mode forces rank 2; otherwise keep existing rank (default 1).\n  const contactRank = mode === 'replacement' ? '2' : (s(get(j,'contactRank')) || '1');\n\n  const contactUniqueKey = s(get(j,'contactUniqueKey'))\n    || (companyKey.replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'') + '-contact-' + contactRank);\n\n  out.push({ json: {\n    ...j,\n    uniqueKey: s(get(j,'uniqueKey')) || uKey,\n    website: s(get(j,'website')),\n    company: s(get(j,'company')),\n    contactRank,\n    contactUniqueKey,\n    _mode: mode,\n    _previousName: fullName\n  }});\n\n  if (out.length >= LIMIT) break;\n}\n\nreturn out;"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -2256,
+        3536
+      ],
+      "id": "3bbc066e-aff2-41ec-99ca-0e562e1c0c42",
+      "name": "Select Eligible Leads"
+    },
+    {
+      "parameters": {
+        "query": "={{\n`\"${$json.company}\" (${(\n$json.contactRank == 1\n? ['CFO','\"VP Finance\"','Controller','\"Director of Finance\"','\"Head of Finance\"','Treasurer','\"Finance Manager\"','\"Accounting Manager\"','\"Office Manager\"','\"General Manager\"','Owner']\n: ['COO','\"VP Operations\"','\"Director of Operations\"','\"Operations Manager\"','\"General Manager\"','\"Managing Director\"','President','CEO','Owner','Founder','Partner','\"Office Manager\"']\n).join(' OR ')}) LinkedIn`\n}}",
+        "options": {
+          "topic": "general",
+          "search_depth": "basic",
+          "max_results": 5,
+          "include_answer": "basic"
+        }
+      },
+      "type": "@tavily/n8n-nodes-tavily.tavily",
+      "typeVersion": 1,
+      "position": [
+        -1360,
+        3424
+      ],
+      "id": "d8cb88b8-025e-41db-a871-cdc71dfb43b1",
+      "name": "Tavily Contact Search",
+      "credentials": {
+        "tavilyApi": {
+          "id": "RxG7sFCTyWfA3jlP",
+          "name": "Tavily account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "promptType": "define",
+        "text": "=You are the OrdrPay Contact Extractor.\n\n## LEAD\n{{ JSON.stringify($('Select Eligible Leads').item.json) }}\n\n## TAVILY SEARCH RESULTS\n{{ JSON.stringify($json) }}\n\n## TASK\nSelect exactly ONE real person from the search results who currently works at \"{{ $('Select Eligible Leads').item.json.company }}\" and could decide on, or influence, how the company handles payment processing.\n\n## RULES\n1. The person MUST work at this exact company. If the results only show people at OTHER companies (even similar names), return every field empty. A wrong-company contact is worse than no contact.\n2. If _mode is \"replacement\", you must NOT select \"{{ $('Select Eligible Leads').item.json._previousName }}\". Pick a DIFFERENT person at the same company. If no different person exists in the results, return every field empty.\n3. contactRank 1 preference order: CFO, Chief Financial Officer, VP Finance, Treasurer, Director of Finance, Head of Finance, Controller, Finance Manager, Accounting Manager, Office Manager, General Manager, Owner.\n4. contactRank 2 preference order: Controller, Director of Finance, Finance Manager, COO, VP Operations, Director of Operations, Operations Manager, General Manager, Managing Director, President, CEO, Owner, Founder, Partner, Office Manager.\n5. FALLBACK: if nobody in the results matches the preference list, you may select the most senior person at the company who appears in the results (any C-level, VP, Director, Head, Manager, Owner, or Partner). Never select clearly irrelevant roles for payments: interns, sales reps, recruiters, HR, marketing coordinators, engineers, drivers, servers, cashiers.\n6. Never invent a name, title, or LinkedIn URL. Use only what literally appears in the search results.\n7. Split the name correctly: \"firstName\" is the given name only; \"lastName\" is the family name including compound surnames (e.g. \"van der Berg\", \"De La Cruz\"). EXCLUDE credentials, suffixes and titles from both fields (CPA, MBA, Jr., III, Dr., PhD). If you cannot determine both a first and last name, return every field empty.\n8. Do NOT output an email or phone number.\n9. In \"notes\", state in one sentence which search result the contact came from, or why no contact was selected. If the FALLBACK rule was used, start notes with \"FALLBACK:\".\n\n## OUTPUT\nReturn ONLY this JSON object. No markdown, no code fences, no commentary:\n{\"firstName\":\"\",\"lastName\":\"\",\"title\":\"\",\"linkedin\":\"\",\"contactReason\":\"\",\"notes\":\"\"}",
+        "options": {
+          "systemMessage": "You extract one verified decision-maker from provided search results. You never invent people. You return only the requested JSON object and nothing else."
+        }
+      },
+      "type": "@n8n/n8n-nodes-langchain.agent",
+      "typeVersion": 3.1,
+      "position": [
+        -1136,
+        3424
+      ],
+      "id": "0e1c97c9-8a99-40d3-9cda-7eeb189f5fad",
+      "name": "Contact Extractor"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "@n8n/n8n-nodes-langchain.lmChatDeepSeek",
+      "typeVersion": 1,
+      "position": [
+        -1056,
+        3648
+      ],
+      "id": "ad685647-dca9-4f9d-a629-dc1d431a9b25",
+      "name": "DeepSeek Chat Model",
+      "credentials": {
+        "deepSeekApi": {
+          "id": "YlDJtNgsV99HirOA",
+          "name": "DeepSeek account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// ============================================================\n// NORMALIZE CONTACT RESULT (v12)\n// The LLM supplies firstName/lastName/title/linkedin/reason/notes.\n// ALL statuses are written here by code, with fixed spelling.\n// A contact only counts as \"found\" if BOTH firstName and lastName\n// exist \u2014 email finders need both, so a half-name is useless.\n// ============================================================\nconst lead = $('Select Eligible Leads').item.json;\n\n// --- Parse the agent output defensively (never crash the run) ---\nlet parsed = {};\nlet raw = $json.output ?? $json.text ?? $json;\nif (typeof raw === 'string') {\n  const cleaned = raw.replace(/```json/gi, '').replace(/```/g, '').trim();\n  try { parsed = JSON.parse(cleaned); } catch (e) { parsed = {}; }\n} else if (raw && typeof raw === 'object') {\n  parsed = raw;\n}\n\nconst clean = (v) => (v ?? '').toString().trim();\nlet firstName = clean(parsed.firstName);\nlet lastName  = clean(parsed.lastName);\n\n// Backwards compatibility: if the model returned a single \"name\", split it.\nif (!firstName && !lastName && clean(parsed.name)) {\n  const parts = clean(parsed.name).split(/\\s+/);\n  firstName = parts[0] || '';\n  lastName  = parts.slice(1).join(' ');\n}\n\nconst fullName = [firstName, lastName].filter(Boolean).join(' ');\nconst isReplacement = lead._mode === 'replacement';\n\n// Safety: in replacement mode the model must not return the same person.\nif (isReplacement && fullName && fullName.toLowerCase() === clean(lead._previousName).toLowerCase()) {\n  firstName = '';\n  lastName = '';\n}\n\n// Email finders require BOTH parts.\nconst found = firstName.length > 0 && lastName.length > 0;\n\nreturn {\n  json: {\n    contactUniqueKey: lead.contactUniqueKey,\n    uniqueKey: lead.uniqueKey,\n    company: lead.company,\n    website: clean(lead.website),\n    contactRank: lead.contactRank,\n    firstName: found ? firstName : '',\n    lastName: found ? lastName : '',\n    title: found ? clean(parsed.title) : '',\n    linkedin: found ? clean(parsed.linkedin) : '',\n    contactReason: found ? clean(parsed.contactReason) : '',\n    notes: clean(parsed.notes),\n    email: '',\n    phone: '',\n    status: found ? (isReplacement ? 'Replacement Contact Found' : 'Contact Found') : 'Not Found At All',\n    verifiedContact: found ? 'YES' : 'NO',\n    verifiedEmail: '',\n    verificationStatus: found ? 'Needs Verification' : 'Not Found At All'\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -784,
+        3424
+      ],
+      "id": "8f802c3a-6137-4c6b-a2c2-622c1712fadb",
+      "name": "Normalize Contact Result"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "b1000000-0000-0000-0000-000000000001",
+              "leftValue": "={{ $json.email }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "empty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        -560,
+        3424
+      ],
+      "id": "9b28da10-199b-4374-b601-4c1d92d984ef",
+      "name": "Has Contact"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://app.icypeas.com/api/sync/email-search",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"contactUniqueKey\": \"{{ $json.contactUniqueKey }}\",\n  \"uniqueKey\": \"{{ $json.uniqueKey }}\",\n  \"firstname\": \"{{ $json.firstName }}\",\n  \"lastname\": \"{{ $json.lastName }}\",\n  \"domainOrCompany\": \"{{ $json.website ? $json.website.replace(/^https?:\\/\\//,'').replace(/^www\\./,'').split('/')[0] : $json.company }}\"\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        -336,
+        3344
+      ],
+      "id": "08ac9417-0d3a-4109-8732-b7409ffdabac",
+      "name": "Icypeas Email Search",
+      "retryOnFail": true,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "WBkrZjPveyAUl2YI",
+          "name": "Header Auth account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// ============================================================\n// EXTRACT EMAIL RESULT\n// Pairs the Icypeas response back to its lead via item linking\n// (no fragile positional Merge node).\n// ============================================================\nconst lead = $('Has Contact').item.json;\nconst r = $json;\n\nlet email = '';\nconst candidateArrays = [\n  r.emails,\n  r.item && r.item.emails,\n  r.item && r.item.results && r.item.results.emails,\n  r.results && r.results.emails\n];\nfor (const arr of candidateArrays) {\n  if (Array.isArray(arr) && arr.length > 0) {\n    const first = arr[0];\n    email = typeof first === 'string' ? first : ((first && first.email) || '');\n    if (email) break;\n  }\n}\nemail = (email || '').toString().trim();\n\nreturn {\n  json: {\n    ...lead,\n    email: email,\n    verifiedEmail: email ? 'YES' : 'NO',\n    verificationStatus: email ? 'Verified Ready for Gmail Draft' : 'Email Not Found'\n  }\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -112,
+        3344
+      ],
+      "id": "ffb11225-785d-40cc-8ffd-9a833c51fbeb",
+      "name": "Extract Email Result"
+    },
+    {
+      "parameters": {
+        "batchSize": 3,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.splitInBatches",
+      "typeVersion": 3,
+      "position": [
+        -2032,
+        3536
+      ],
+      "id": "d36c9a4b-ce82-44c1-bffa-a5ccf9b89b05",
+      "name": "Loop Over Leads1"
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.dropcontact.io/batch",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"data\": [\n    {\n      \"first_name\": \"{{ $json.firstName }}\",\n      \"last_name\": \"{{ $json.lastName }}\",\n      \"website\": \"{{ $json.website ? $json.website.replace(/^https?:\\/\\//,'').replace(/^www\\./,'').split('/')[0] : '' }}\"\n    }\n  ],\n  \"siren\": false,\n  \"language\": \"en\"\n}",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        1008,
+        3200
+      ],
+      "id": "59fca2c6-efdb-4b6b-8ae4-a74e1d396f8b",
+      "name": "Dropcontact Submit1",
+      "retryOnFail": true,
+      "waitBetweenTries": 5000,
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "WBkrZjPveyAUl2YI",
+          "name": "Header Auth account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "amount": 12
+      },
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        1232,
+        3200
+      ],
+      "id": "22021164-e4aa-4931-a1dd-7b5c7646f3d5",
+      "name": "Wait For Dropcontact1",
+      "webhookId": "dc-wait-7a1b"
+    },
+    {
+      "parameters": {
+        "url": "=https://api.dropcontact.io/batch/{{ $json.request_id }}",
+        "authentication": "genericCredentialType",
+        "genericAuthType": "httpHeaderAuth",
+        "options": {}
+      },
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.4,
+      "position": [
+        1456,
+        3200
+      ],
+      "id": "1dc6aec9-a080-474c-9424-c0abe2933e1c",
+      "name": "Dropcontact Fetch1",
+      "retryOnFail": true,
+      "waitBetweenTries": 5000,
+      "maxTries": 3,
+      "credentials": {
+        "httpHeaderAuth": {
+          "id": "WBkrZjPveyAUl2YI",
+          "name": "Header Auth account"
+        }
+      },
+      "onError": "continueRegularOutput"
+    },
+    {
+      "parameters": {
+        "mode": "runOnceForEachItem",
+        "jsCode": "// FINALIZE after Dropcontact (3rd pass).\n// Pulls email + (optionally) a LinkedIn URL from Dropcontact, then routes:\n//  - email found anywhere   -> Verified Ready for Gmail Draft\n//  - no email but LinkedIn   -> LinkedIn Only (usable contact, reach via LinkedIn)\n//  - no email, no LinkedIn   -> Email Not Found (genuine miss)\nconst lead = $('Merge Fallback Email1').item.json;  // carries name/title/linkedin/status etc.\nconst r = $json;\n\n// Dropcontact returns: { success, data: [ { email:[{email,qualification}], linkedin, ... } ] }\nlet email = '';\nlet dcLinkedin = '';\ntry {\n  const rec = (r && r.data && r.data[0]) ? r.data[0] : {};\n  if (Array.isArray(rec.email) && rec.email.length) {\n    email = (rec.email[0].email || '').toString().trim();\n  } else if (typeof rec.email === 'string') {\n    email = rec.email.trim();\n  }\n  dcLinkedin = (rec.linkedin || '').toString().trim();\n} catch (e) {}\n\nconst finalEmail = (lead.email && lead.email.trim()) ? lead.email.trim() : email;\nconst finalLinkedin = (lead.linkedin && lead.linkedin.trim()) ? lead.linkedin.trim() : dcLinkedin;\n\nlet status = lead.status || 'Contact Found';\nlet verificationStatus;\nif (finalEmail) {\n  verificationStatus = 'Verified Ready for Gmail Draft';\n} else if (finalLinkedin) {\n  status = 'LinkedIn Only';\n  verificationStatus = 'LinkedIn Only';\n} else {\n  verificationStatus = 'Email Not Found';\n}\n\nreturn { json: {\n  ...lead,\n  email: finalEmail,\n  linkedin: finalLinkedin,\n  verifiedEmail: finalEmail ? 'YES' : 'NO',\n  status,\n  verificationStatus\n}};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1680,
+        3200
+      ],
+      "id": "67df1439-e547-47a4-a702-a013f5b89314",
+      "name": "Finalize Dropcontact + LinkedIn Route1"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "f1",
+              "leftValue": "={{ $json.email }}",
+              "rightValue": "",
+              "operator": {
+                "type": "string",
+                "operation": "notEmpty",
+                "singleValue": true
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        784,
+        3280
+      ],
+      "id": "f0dd9c8d-b90d-4219-999b-78d32b692464",
+      "name": "Prospeo Found Email?1"
+    },
+    {
+      "parameters": {
+        "operation": "appendOrUpdate",
+        "documentId": {
+          "__rl": true,
+          "value": "1ngOKcH7exfGsQajYoJfWWSGdW5UMA4kKE-yMTQVdXk4",
+          "mode": "list",
+          "cachedResultName": "OrdrPay LeadGen V3",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ngOKcH7exfGsQajYoJfWWSGdW5UMA4kKE-yMTQVdXk4/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": 1859134493,
+          "mode": "list",
+          "cachedResultName": "LeadGEN",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/1ngOKcH7exfGsQajYoJfWWSGdW5UMA4kKE-yMTQVdXk4/edit#gid=1859134493"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "contactUniqueKey": "={{ $json.contactUniqueKey }}",
+            "firstName": "={{ $json.firstName || \"\" }}",
+            "lastName": "={{ $json.lastName || \"\" }}",
+            "title": "={{ $json.title || \"\" }}",
+            "linkedin": "={{ $json.linkedin || \"\" }}",
+            "email": "={{ $json.email || \"\" }}",
+            "contactReason": "={{ $json.contactReason || \"\" }}",
+            "notes": "={{ $json.notes || \"\" }}",
+            "status": "={{ $json.status || \"\" }}",
+            "verifiedContact": "={{ $json.verifiedContact || \"\" }}",
+            "verifiedEmail": "={{ $json.verifiedEmail || \"\" }}",
+            "verificationStatus": "={{ $json.verificationStatus || \"\" }}",
+            "uniqueKey": "={{ $json.uniqueKey }}"
+          },
+          "matchingColumns": [
+            "contactUniqueKey"
+          ],
+          "schema": [
+            {
+              "id": "company",
+              "displayName": "company",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "market",
+              "displayName": "market",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "tier",
+              "displayName": "tier",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "industry",
+              "displayName": "industry",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "estimatedRevenue",
+              "displayName": "estimatedRevenue",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "evidenceFound",
+              "displayName": "evidenceFound",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "confidence",
+              "displayName": "confidence",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "confidenceReason",
+              "displayName": "confidenceReason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "website",
+              "displayName": "website",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "painPoint",
+              "displayName": "painPoint",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "whyFit",
+              "displayName": "whyFit",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "uniqueKey",
+              "displayName": "uniqueKey",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "contactUniqueKey",
+              "displayName": "contactUniqueKey",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "contactRank",
+              "displayName": "contactRank",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "firstName",
+              "displayName": "firstName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "lastName",
+              "displayName": "lastName",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "title",
+              "displayName": "title",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "email",
+              "displayName": "email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "linkedin",
+              "displayName": "linkedin",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "phone",
+              "displayName": "phone",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "contactReason",
+              "displayName": "contactReason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "notes",
+              "displayName": "notes",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "subject",
+              "displayName": "subject",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "body",
+              "displayName": "body",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "status",
+              "displayName": "status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "verifiedContact",
+              "displayName": "verifiedContact",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "verifiedEmail",
+              "displayName": "verifiedEmail",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "verificationStatus",
+              "displayName": "verificationStatus",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "sendDate",
+              "displayName": "sendDate",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "followUpSent",
+              "displayName": "followUpSent",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "followUpDate",
+              "displayName": "followUpDate",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "confidencereason",
+              "displayName": "confidencereason",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            },
+            {
+              "id": "data",
+              "displayName": "data",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        1904,
+        3472
+      ],
+      "id": "bb4428c4-d424-4de2-93bb-e407bb02e04c",
+      "name": "Update Lead Row",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "M9L8ZIDdoQLUdw2r",
+          "name": "Google Sheets OAuth2 API"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Start Workflow": {
+      "main": [
+        [
+          {
+            "node": "Get row(s) in sheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Set Processing Lock": {
+      "main": [
+        [
+          {
+            "node": "Restore Lead After Lock",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Restore Lead After Lock": {
+      "main": [
+        [
+          {
+            "node": "Tavily Contact Search",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Icypeas Found Email?1": {
+      "main": [
+        [
+          {
+            "node": "Update Lead Row",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Prospeo Email Finder1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prospeo Email Finder1": {
+      "main": [
+        [
+          {
+            "node": "Merge Fallback Email1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Merge Fallback Email1": {
+      "main": [
+        [
+          {
+            "node": "Prospeo Found Email?1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Get row(s) in sheet": {
+      "main": [
+        [
+          {
+            "node": "Select Eligible Leads",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Select Eligible Leads": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Leads1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Tavily Contact Search": {
+      "main": [
+        [
+          {
+            "node": "Contact Extractor",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Contact Extractor": {
+      "main": [
+        [
+          {
+            "node": "Normalize Contact Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "DeepSeek Chat Model": {
+      "ai_languageModel": [
+        [
+          {
+            "node": "Contact Extractor",
+            "type": "ai_languageModel",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Normalize Contact Result": {
+      "main": [
+        [
+          {
+            "node": "Has Contact",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has Contact": {
+      "main": [
+        [
+          {
+            "node": "Icypeas Email Search",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Update Lead Row",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Icypeas Email Search": {
+      "main": [
+        [
+          {
+            "node": "Extract Email Result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Extract Email Result": {
+      "main": [
+        [
+          {
+            "node": "Icypeas Found Email?1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Loop Over Leads1": {
+      "main": [
+        [],
+        [
+          {
+            "node": "Set Processing Lock",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dropcontact Submit1": {
+      "main": [
+        [
+          {
+            "node": "Wait For Dropcontact1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait For Dropcontact1": {
+      "main": [
+        [
+          {
+            "node": "Dropcontact Fetch1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Dropcontact Fetch1": {
+      "main": [
+        [
+          {
+            "node": "Finalize Dropcontact + LinkedIn Route1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Finalize Dropcontact + LinkedIn Route1": {
+      "main": [
+        [
+          {
+            "node": "Update Lead Row",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Prospeo Found Email?1": {
+      "main": [
+        [
+          {
+            "node": "Update Lead Row",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Dropcontact Submit1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Lead Row": {
+      "main": [
+        [
+          {
+            "node": "Loop Over Leads1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "a2c3fde1-0bd5-4ceb-ba3d-e513f685896c",
+  "meta": {
+    "instanceId": "7404655d9cf07e242539a0e305027866071dc0712972d94c8b205ec109df87c8"
+  },
+  "id": "qWbezphnAI1KVXW7",
+  "tags": []
+}
